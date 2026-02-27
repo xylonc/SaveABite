@@ -1,0 +1,25 @@
+{% extends 'SaveABite/layout.html' %}
+
+{% block title %}
+    foodtracker
+{% endblock %}
+
+{% block body %}
+{% load static %}
+<div id="app"></div>
+<script type="text/babel">
+    function App() {
+        const [state, setState] = React.useState({
+        });
+
+        return (
+            <div>
+            </div>
+        )
+
+    }
+
+    ReactDOM.render(<App />, document.querySelector("#app"));
+</script>
+
+{% endblock %}
