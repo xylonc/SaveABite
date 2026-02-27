@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+    <meta charset="UTF-8" />
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/babel-standalone/babel.min.js"></script>
+    <title>
+        {% block title %}{% endblock %}
+    </title>
+    <link href="{% static 'SaveABite/styles.css' %}" rel='stylesheet'>
+</head>
+<body>
+    {% block body %}{% endblock %}
+</body>
+</html>
