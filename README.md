@@ -1,8 +1,8 @@
 # SaveABite
-Food-waste app built by a team of [N] at DSTA BrainHack 2024 (CODE_EXP).
+Food-waste app built by a team of 4 at DSTA BrainHack 2024 (CODE_EXP).
 Users track groceries nearing expiry; businesses list surplus food on a map.
 
-Mirrored from my teammate's repo [link] to keep a stable copy.
+Mirrored from my teammate's repo to keep a stable copy.
 
 ## My part: the React Native (Expo) frontend
 - Grocery tracker: list with expiry colouring, swipe-to-delete, add form (REST calls to the team's backend)
